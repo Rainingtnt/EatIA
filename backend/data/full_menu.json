@@ -1,0 +1,413 @@
+[
+  {
+    "name": "Margherita",
+    "category": "pizza",
+    "prices": {
+      "small": 7.5,
+      "medium": 9.5,
+      "large": 12.5
+    },
+    "ingredients": ["tomato", "mozzarella", "basil"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["classic", "vegetarian"]
+  },
+  {
+    "name": "Reine",
+    "category": "pizza",
+    "prices": {
+      "small": 9.0,
+      "medium": 11.0,
+      "large": 14.0
+    },
+    "ingredients": ["tomato", "mozzarella", "ham", "mushrooms"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["classic"]
+  },
+  {
+    "name": "4 Seasons",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["tomato", "mozzarella", "ham", "mushrooms", "artichokes", "olives"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["classic"]
+  },
+  {
+    "name": "Neapolitan",
+    "category": "pizza",
+    "prices": {
+      "small": 9.5,
+      "medium": 11.5,
+      "large": 14.5
+    },
+    "ingredients": ["tomato", "mozzarella", "anchovies", "olives", "oregano"],
+    "allergens": ["lactose", "gluten", "fish"],
+    "available": true,
+    "tags": ["classic"]
+  },
+  {
+    "name": "Capricciosa",
+    "category": "pizza",
+    "prices": {
+      "small": 10.0,
+      "medium": 12.0,
+      "large": 15.0
+    },
+    "ingredients": ["tomato", "mozzarella", "ham", "mushrooms", "artichokes", "olives"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["classic"]
+  },
+  {
+    "name": "4 Cheeses",
+    "category": "pizza",
+    "prices": {
+      "small": 10.0,
+      "medium": 12.0,
+      "large": 15.0
+    },
+    "ingredients": ["mozzarella", "gorgonzola", "parmesan", "emmental"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["cheesy", "vegetarian"]
+  },
+  {
+    "name": "Parmigiana",
+    "category": "pizza",
+    "prices": {
+      "small": 10.0,
+      "medium": 12.0,
+      "large": 15.0
+    },
+    "ingredients": ["tomato", "mozzarella", "eggplants", "parmesan"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["cheesy", "vegetarian"]
+  },
+  {
+    "name": "Honey Goat Cheese",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["cream", "mozzarella", "goat cheese", "honey"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["cheesy", "vegetarian"]
+  },
+  {
+    "name": "Bufala",
+    "category": "pizza",
+    "prices": {
+      "small": 11.5,
+      "medium": 13.5,
+      "large": 16.5
+    },
+    "ingredients": ["tomato", "mozzarella di bufala", "basil"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["cheesy", "vegetarian"]
+  },
+  {
+    "name": "Diavola",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["tomato", "mozzarella", "spicy salami"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["spicy"]
+  },
+  {
+    "name": "Mexican",
+    "category": "pizza",
+    "prices": {
+      "small": 11.0,
+      "medium": 13.0,
+      "large": 16.0
+    },
+    "ingredients": ["tomato", "mozzarella", "ground beef", "peppers", "onions", "chili"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["spicy"]
+  },
+  {
+    "name": "Oriental",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["tomato", "mozzarella", "merguez sausage", "peppers"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["spicy"]
+  },
+  {
+    "name": "BBQ Chicken",
+    "category": "pizza",
+    "prices": {
+      "small": 11.0,
+      "medium": 13.0,
+      "large": 16.0
+    },
+    "ingredients": ["barbecue sauce", "mozzarella", "chicken", "onions"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["meat"]
+  },
+  {
+    "name": "Prosciutto",
+    "category": "pizza",
+    "prices": {
+      "small": 11.0,
+      "medium": 13.0,
+      "large": 16.0
+    },
+    "ingredients": ["tomato", "mozzarella", "cured ham"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["meat"]
+  },
+  {
+    "name": "Bolognese",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["tomato", "mozzarella", "bolognese sauce"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["meat"]
+  },
+  {
+    "name": "Savoyarde",
+    "category": "pizza",
+    "prices": {
+      "small": 12.0,
+      "medium": 14.0,
+      "large": 17.0
+    },
+    "ingredients": ["cream", "mozzarella", "reblochon cheese", "potatoes", "bacon bits"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["meat"]
+  },
+  {
+    "name": "Forestière",
+    "category": "pizza",
+    "prices": {
+      "small": 11.0,
+      "medium": 13.0,
+      "large": 16.0
+    },
+    "ingredients": ["cream", "mozzarella", "mushrooms", "bacon bits"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["meat"]
+  },
+  {
+    "name": "Tonno",
+    "category": "pizza",
+    "prices": {
+      "small": 10.0,
+      "medium": 12.0,
+      "large": 15.0
+    },
+    "ingredients": ["tomato", "mozzarella", "tuna", "onions"],
+    "allergens": ["lactose", "gluten", "fish"],
+    "available": true,
+    "tags": ["seafood"]
+  },
+  {
+    "name": "Seafood",
+    "category": "pizza",
+    "prices": {
+      "small": 12.5,
+      "medium": 14.5,
+      "large": 17.5
+    },
+    "ingredients": ["tomato", "mozzarella", "shrimps", "squid", "mussels"],
+    "allergens": ["lactose", "gluten", "crustaceans"],
+    "available": true,
+    "tags": ["seafood"]
+  },
+  {
+    "name": "Salmon",
+    "category": "pizza",
+    "prices": {
+      "small": 11.5,
+      "medium": 13.5,
+      "large": 16.5
+    },
+    "ingredients": ["cream", "mozzarella", "smoked salmon", "dill"],
+    "allergens": ["lactose", "gluten", "fish"],
+    "available": true,
+    "tags": ["seafood"]
+  },
+  {
+    "name": "Veggie Deluxe",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["tomato", "mozzarella", "zucchinis", "eggplants", "peppers", "onions"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["vege", "vegetarian"]
+  },
+  {
+    "name": "Truffle",
+    "category": "pizza",
+    "prices": {
+      "small": 13.0,
+      "medium": 15.0,
+      "large": 18.0
+    },
+    "ingredients": ["cream", "mozzarella", "mushrooms", "truffle oil"],
+    "allergens": ["lactose", "gluten"],
+    "available": true,
+    "tags": ["vege", "vegetarian"]
+  },
+  {
+    "name": "Pesto",
+    "category": "pizza",
+    "prices": {
+      "small": 10.5,
+      "medium": 12.5,
+      "large": 15.5
+    },
+    "ingredients": ["pesto", "mozzarella", "cherry tomatoes"],
+    "allergens": ["lactose", "gluten", "nuts"],
+    "available": true,
+    "tags": ["vege", "vegetarian"]
+  },
+  {
+    "name": "Vegan Cheese",
+    "category": "pizza",
+    "prices": {
+      "small": 9.5,
+      "medium": 11.5,
+      "large": 14.5
+    },
+    "ingredients": ["tomato", "vegan cheese", "basil"],
+    "allergens": ["gluten"],
+    "available": true,
+    "tags": ["vege", "vegetarian", "vegan"]
+  },
+  {
+    "name": "Coca-Cola",
+    "category": "drink",
+    "prices": 2.5,
+    "ingredients": [],
+    "allergens": [],
+    "available": true,
+    "tags": ["drink"]
+  },
+  {
+    "name": "Still water",
+    "category": "drink",
+    "prices": 1.5,
+    "ingredients": ["water"],
+    "allergens": [],
+    "available": true,
+    "tags": ["drink", "healthy"]
+  },
+  {
+    "name": "Sparkling water",
+    "category": "drink",
+    "prices": 2.0,
+    "ingredients": ["water"],
+    "allergens": [],
+    "available": true,
+    "tags": ["drink"]
+  },
+  {
+    "name": "Orange juice",
+    "category": "drink",
+    "prices": 3.0,
+    "ingredients": ["orange"],
+    "allergens": [],
+    "available": true,
+    "tags": ["drink", "healthy"]
+  },
+  {
+    "name": "Beer",
+    "category": "drink",
+    "prices": 4.0,
+    "ingredients": [],
+    "allergens": ["gluten"],
+    "available": true,
+    "tags": ["drink", "alcohol"]
+  },
+  {
+    "name": "Red wine",
+    "category": "drink",
+    "prices": 5.0,
+    "ingredients": ["grape"],
+    "allergens": ["sulfites"],
+    "available": true,
+    "tags": ["drink", "alcohol"]
+  },
+  {
+    "name": "White wine",
+    "category": "drink",
+    "prices": 5.0,
+    "ingredients": ["grape"],
+    "allergens": ["sulfites"],
+    "available": true,
+    "tags": ["drink", "alcohol"]
+  },
+  {
+    "name": "Iced tea",
+    "category": "drink",
+    "prices": 2.5,
+    "ingredients": ["tea", "sugar"],
+    "allergens": [],
+    "available": true,
+    "tags": ["drink", "fresh"]
+  },
+  {
+    "name": "Tiramisu",
+    "category": "dessert",
+    "prices": 5.0,
+    "ingredients": ["mascarpone", "coffee", "biscuits", "cocoa"],
+    "allergens": ["lactose", "gluten", "eggs"],
+    "available": true,
+    "tags": ["sweet", "italian"]
+  },
+  {
+    "name": "Panna Cotta",
+    "category": "dessert",
+    "prices": 4.5,
+    "ingredients": ["cream", "sugar", "vanille"],
+    "allergens": ["lactose"],
+    "available": true,
+    "tags": ["sweet"]
+  },
+  {
+    "name": "Ice cream",
+    "category": "dessert",
+    "prices": 3.5,
+    "ingredients": ["milk", "sugar"],
+    "allergens": ["lactose"],
+    "available": true,
+    "tags": ["sweet", "fresh"]
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "restaurant": {
+    "name": "Aux mille saveurs",
+    "contact": {
+      "address": "123 Rue de la Gastronomie, 75000 Paris",
+      "phone": "+33 1 23 45 67 89"
+    },
+    "pizza_sizes": ["small", "medium", "large"],
+    "menu_categories": ["pizza", "drink", "dessert"],
+    "locations": ["dining_room", "terrace"],
+    "config_reservation": {
+      "slots": ["12:00", "12:30", "13:00", "13:30", "19:00", "19:30", "20:00", "20:30", "21:00"],
+      "tables": [
+        { "id": 1,  "capacity": 2, "location": "dining_room", "label": "Table 1" },
+        { "id": 2,  "capacity": 2, "location": "dining_room", "label": "Table 2" },
+        { "id": 3,  "capacity": 2, "location": "terrace",     "label": "Table 3" },
+        { "id": 4,  "capacity": 4, "location": "dining_room", "label": "Table 4" },
+        { "id": 5,  "capacity": 4, "location": "dining_room", "label": "Table 5" },
+        { "id": 6,  "capacity": 4, "location": "dining_room", "label": "Table 6" },
+        { "id": 7,  "capacity": 4, "location": "terrace",     "label": "Table 7" },
+        { "id": 8,  "capacity": 4, "location": "terrace",     "label": "Table 8" },
+        { "id": 9,  "capacity": 6, "location": "dining_room", "label": "Table 9" },
+        { "id": 10, "capacity": 6, "location": "dining_room", "label": "Table 10" },
+        { "id": 11, "capacity": 8, "location": "dining_room", "label": "Table 11" },
+        { "id": 12, "capacity": 8, "location": "dining_room", "label": "Table 12" }
+      ]
+    },
+    "menu": [
+      {
+        "name": "margherita",
+        "category": "pizza",
+        "prices": { "small": 7.5, "medium": 9.5, "large": 12.5 },
+        "ingredients": ["tomato", "mozzarella", "basil"],
+        "allergens": ["lactose", "gluten"],
+        "available": true,
+        "tags": ["classic", "vegetarian"]
+      },
+      {
+        "name": "reine",
+        "category": "pizza",
+        "prices": { "small": 9.0, "medium": 11.0, "large": 14.0 },
+        "ingredients": ["tomato", "mozzarella", "ham", "mushrooms"],
+        "allergens": ["lactose", "gluten"],
+        "available": true,
+        "tags": ["classic"]
+      },
+      {
+        "name": "4 cheeses",
+        "category": "pizza",
+        "prices": { "small": 10.0, "medium": 12.0, "large": 15.0 },
+        "ingredients": ["mozzarella", "gorgonzola", "parmesan", "emmental"],
+        "allergens": ["lactose", "gluten"],
+        "available": true,
+        "tags": ["cheesy", "vegetarian"]
+      },
+      {
+        "name": "diavola",
+        "category": "pizza",
+        "prices": { "small": 10.5, "medium": 12.5, "large": 15.5 },
+        "ingredients": ["tomato", "mozzarella", "spicy salami"],
+        "allergens": ["lactose", "gluten"],
+        "available": true,
+        "tags": ["spicy"]
+      },
+      {
+        "name": "savoyarde",
+        "category": "pizza",
+        "prices": { "small": 12.0, "medium": 14.0, "large": 17.0 },
+        "ingredients": ["cream", "mozzarella", "reblochon cheese", "potatoes", "bacon bits"],
+        "allergens": ["lactose", "gluten"],
+        "available": true,
+        "tags": ["meat"]
+      },
+      {
+        "name": "salmon",
+        "category": "pizza",
+        "prices": { "small": 11.5, "medium": 13.5, "large": 16.5 },
+        "ingredients": ["cream", "mozzarella", "smoked salmon", "dill"],
+        "allergens": ["lactose", "gluten", "fish"],
+        "available": true,
+        "tags": ["seafood"]
+      },
+      {
+        "name": "vegan cheese",
+        "category": "pizza",
+        "prices": { "small": 9.5, "medium": 11.5, "large": 14.5 },
+        "ingredients": ["tomato", "vegan cheese", "basil"],
+        "allergens": ["gluten"],
+        "available": true,
+        "tags": ["vege", "vegetarian", "vegan"]
+      },
+      {
+        "name": "coca-cola",
+        "category": "drink",
+        "prices": 2.5,
+        "ingredients": [],
+        "allergens": [],
+        "available": false,
+        "tags": ["drink"]
+      },
+      {
+        "name": "beer",
+        "category": "drink",
+        "prices": 4.0,
+        "ingredients": [],
+        "allergens": ["gluten"],
+        "available": true,
+        "tags": ["drink", "alcohol"]
+      },
+      {
+        "name": "tiramisu",
+        "category": "dessert",
+        "prices": 5.0,
+        "ingredients": ["mascarpone", "coffee", "biscuits", "cocoa"],
+        "allergens": ["lactose", "gluten", "eggs"],
+        "available": true,
+        "tags": ["sweet", "italian"]
+      }
+    ]
+  }
+}
